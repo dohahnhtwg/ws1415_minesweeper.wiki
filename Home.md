@@ -1,3 +1,5 @@
+# Documentation
+
 1. Download and setup instructions
 2. Component structure
 3. Class diagram per component
