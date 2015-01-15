@@ -1,6 +1,6 @@
 # Documentation
 
-1. Download and setup instructions
+1. [Download and setup instructions](https://github.com/dohahnhtwg/ws1415_minesweeper/wiki/Download-and-setup-instructions)
 2. Component structure
 3. Class diagram per component
 4. Detailed class diagrams and explanation for hotspots and all Patterns used
