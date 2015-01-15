@@ -1,1 +1,1 @@
-## Component structure
+## Component Structure
