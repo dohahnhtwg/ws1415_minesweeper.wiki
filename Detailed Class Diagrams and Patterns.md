@@ -1,0 +1,1 @@
+## Detailed class diagrams and all Patterns used
